@@ -178,16 +178,16 @@ export function StickyNav({ searchQuery, onSearchChange }: StickyNavProps) {
           </div>
         )}
 
-        {/* Mobile/tablet horizontal quick-jump strip with comfortable 40px tap height */}
+        {/* Mobile/tablet wrapped quick-jump nav so all sections remain visible */}
         <nav
           aria-label="Быстрые разделы"
-          className="flex lg:hidden items-center gap-2 overflow-x-auto border-t border-slate-800/70 py-1.5 text-xs font-medium text-slate-300 no-scrollbar"
+          className="flex lg:hidden flex-wrap items-center justify-center sm:justify-start gap-x-1.5 gap-y-0.5 border-t border-slate-800/70 py-1.5 text-xs font-medium text-slate-300"
         >
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="inline-flex min-h-[36px] items-center rounded-md px-2.5 whitespace-nowrap shrink-0 hover:bg-slate-800/70 hover:text-amber-400 transition-colors"
+              className="inline-flex min-h-[34px] items-center rounded-md px-2 whitespace-nowrap hover:bg-slate-800/70 hover:text-amber-400 transition-colors"
             >
               {link.label}
             </a>

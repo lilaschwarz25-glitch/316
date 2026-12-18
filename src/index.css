@@ -9,7 +9,7 @@
 @layer base {
   html {
     font-family: var(--font-sans);
-    scroll-padding-top: 6.75rem;
+    scroll-padding-top: 8.5rem;
     background-color: #0F172A;
     color: #F1F5F9;
     -webkit-tap-highlight-color: transparent;
