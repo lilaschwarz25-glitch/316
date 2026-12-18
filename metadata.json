@@ -1,0 +1,8 @@
+{
+  "name": "Remix Правила сервера 316",
+  "description": "Единый свод правил сервера 316: главные запреты, порядок дуэлей и урегулирования грабежей, сетка городов, совет НАП-10 и система наказаний.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
